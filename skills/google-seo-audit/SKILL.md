@@ -1,6 +1,6 @@
 ---
 name: google-seo-audit
-description: Audit a web project (codebase, nginx/server config, and optionally a live URL) against 2026 Google Search fundamentals: crawlability, SSR/rendering, Core Web Vitals, compression/caching/HTTP redirects, accurate lastmod/dateModified, structured data, E-E-A-T trust signals, spam-policy safety, and AI Overviews readiness. Use when the user asks for an "SEO audit", "SEO review", "check SEO", or to prepare a site for Google Search.
+description: "Audit a web project (codebase, nginx/server config, and optionally a live URL) against 2026 Google Search fundamentals: crawlability, SSR/rendering, Core Web Vitals, compression/caching/HTTP redirects, accurate lastmod/dateModified, structured data, E-E-A-T trust signals, spam-policy safety, and AI Overviews readiness. Use when the user asks for an \"SEO audit\", \"SEO review\", \"check SEO\", or to prepare a site for Google Search."
 ---
 
 # Google SEO audit (2026)
